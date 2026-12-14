@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Toyota x Callie Rounds</title>
+<meta name="description" content="Three film ideas for Toyota from extreme sports athlete Callie Rounds and her team.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Toyota x Callie Rounds">
+<meta property="og:description" content="Three film ideas for Toyota from extreme sports athlete Callie Rounds and her team.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f2efe9">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>
+  /* ?static=1 shows every slide fully revealed, for screenshots; ?pdf=1 also lays the deck out one slide per page */
+  if (/[?&](static|pdf)=1/.test(location.search)) document.documentElement.classList.add('st');
+  if (/[?&]pdf=1/.test(location.search)) document.documentElement.classList.add('pdf');
+</script>
+<style>
+  :root{
+    /* Toyota (toyota.com, 14 Dec 2026): black and white pages, Toyota red #eb0a1e, and the dust and sand of their truck pages
+       ("The best stories are written in dust and mud", Tacoma). Their type is Toyota Type; Archivo is the closest free match. */
+    --bg:#f2efe9; --alt:#e7e2d8; --text:#16150f; --red:#eb0a1e; --redD:#c40818; --sand:#b39a72; --sandD:#8a7350;
+    --mute:#6f6a60; --faint:rgba(22,21,15,.14); --rule:rgba(22,21,15,.05);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--bg)}
+  body{background:var(--bg);color:var(--text);font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.5}
+  img,svg{display:block;max-width:100%}
+  a{color:inherit}
+
+  body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background-image:linear-gradient(90deg,var(--rule) 1px,transparent 1px);background-size:25% 100%;background-position:12.5% 0}
+
+  .bar{position:fixed;top:0;left:0;right:0;z-index:45;display:flex;justify-content:space-between;align-items:center;padding:22px 32px;font-family:Archivo,Inter,sans-serif;font-weight:600;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--text);pointer-events:none;transition:opacity .3s,color .3s}
+  .bar.off{opacity:0}
+  .bar .x{opacity:.6;margin:0 .5em}
+  .bar .pct{font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:9px}
+  .bar .pct i{width:7px;height:7px;border-radius:50%;background:var(--red)}
+  .bar.onhero{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.25)}
+
+  .slide{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding:120px 32px;z-index:1}
+  .inner{width:100%;max-width:1280px;margin:0 auto;position:relative;z-index:3}
+
+  h1,h2{font-family:Archivo,Inter,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:-.015em;line-height:.98}
+  h1{font-size:clamp(46px,6.4vw,108px)}
+  h2{font-size:clamp(34px,4.4vw,74px)}
+  .it{position:relative;display:inline-block;color:var(--red)}
+  /* a thin dusty sand line drawn under the accent words, like a tyre track */
+  .brush{position:absolute;left:-1%;width:102%;bottom:-.12em;height:.16em;overflow:visible;pointer-events:none;max-width:none}
+  .brush path{fill:none;stroke:var(--sand);stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:var(--len,900px);stroke-dashoffset:var(--len,900px);transition:stroke-dashoffset 1.1s cubic-bezier(.5,0,.2,1) .7s}
+  .in .brush path,.brush.on path{stroke-dashoffset:0}
+  .eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--redD);margin-bottom:24px;font-weight:600}
+  .line{font-size:clamp(15px,1.25vw,18px);color:rgba(22,21,15,.82);max-width:560px;margin-top:28px;line-height:1.6;font-weight:400}
+
+  .r{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+  .in .r,.r.in{opacity:1;transform:none}
+  .d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}.d4{transition-delay:.48s}
+
+  /* photo slides: words first, then a full-bleed picture */
+  .shot{display:block;padding:0;min-height:0;background:var(--bg)}
+  .frame{position:relative;overflow:hidden;height:64vh;height:64svh;background:var(--alt)}
+  .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
+  .frame .cover{position:absolute;inset:0;background:var(--bg);z-index:2;display:none}
+  html.gs .frame .cover{display:block}
+  .words{position:relative;z-index:3;max-width:1344px;margin:0 auto;padding:96px 32px 44px}
+  .words .eyebrow{margin-bottom:18px}
+  .words h2{font-size:clamp(34px,4.3vw,70px)}
+  .words .line{margin-top:22px;max-width:640px}
+  .model{display:inline-block;margin-top:20px;font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);border-top:1px solid var(--faint);padding-top:12px}
+  .model b{color:var(--text);font-weight:600}
+  #c1 .frame img{object-position:40% 40%}
+  #c2 .frame img{object-position:50% 30%}
+  #c3 .frame img{object-position:50% 40%}
+
+  /* hero */
+  #hero{padding:0;align-items:stretch;background:#2a2c30;color:#fff}
+  #hero .frame{position:absolute;inset:0;height:auto;background:#2a2c30}
+  #hero .frame img{object-position:70% 40%}
+  #hero .shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(20,20,22,.36) 0%,rgba(20,20,22,0) 55%),linear-gradient(180deg,rgba(20,20,22,.3) 0%,rgba(20,20,22,0) 40%)}
+  #hero .inner{display:flex;flex-direction:column;align-items:flex-start;padding:15vh 32px 0;max-width:none;margin:0;padding-left:clamp(32px,4vw,64px)}
+  #hero h1{text-shadow:0 1px 2px rgba(0,0,0,.18);font-size:clamp(44px,5.2vw,92px)}
+  #hero .it{color:#fff}
+  #hero .brush path{stroke:var(--red)}
+  .tag{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:500;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:8px 16px;margin-bottom:24px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);background:rgba(22,21,15,.18)}
+  .tag i{width:6px;height:6px;border-radius:50%;background:var(--red)}
+  .wd{display:inline-block;will-change:transform,opacity;margin-right:.22em}
+  .wd:last-child{margin-right:0}
+  .scrollcue{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);z-index:3;font-size:10.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.85);display:flex;flex-direction:column;align-items:center;gap:10px}
+  .scrollcue:after{content:"";width:1px;height:44px;background:linear-gradient(180deg,#fff,transparent);animation:cue 1.8s ease-in-out infinite}
+  @keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+  /* statement */
+  #say h2{font-family:Inter,sans-serif;text-transform:none;font-weight:300;letter-spacing:-.03em;line-height:1.08;font-size:clamp(30px,4.4vw,70px);max-width:1160px}
+  #say h2 .it{font-family:Archivo,Inter,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:-.01em}
+
+  .split{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px;max-width:680px}
+  .stat{border-top:1px solid var(--faint);padding-top:18px}
+  .stat b{display:block;font-family:Archivo,Inter,sans-serif;font-weight:600;font-size:clamp(34px,4.2vw,66px);letter-spacing:-.02em;line-height:1;font-variant-numeric:tabular-nums}
+  .stat>span{display:block;margin-top:10px;font-weight:600;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+  .with{margin-top:30px;font-weight:600;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+  .with b{font-weight:600;color:var(--text)}
+  .real{position:relative;overflow:hidden;aspect-ratio:4/5;margin-left:auto;width:100%;max-width:420px;background:var(--alt)}
+  .real img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform:scale(1.08);transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}
+  .in .real img{transform:scale(1)}
+  #film{background:var(--alt)}
+  #film .split{grid-template-columns:.8fr 1.2fr;align-items:center}
+  .video{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
+  .video video,.video img{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;background:#000}
+  .video .pdfposter{display:none}
+  .ptiles{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-top:40px}
+  .pt{color:inherit;text-decoration:none;display:block}
+  .pt img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;display:block;transition:transform .3s}
+  .pt:hover img{transform:translateY(-3px)}
+  .pt .pb{display:block;margin-top:12px;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--redD)}
+  .pt b{display:block;font-family:Archivo,Inter,sans-serif;font-weight:600;font-size:clamp(24px,2.2vw,34px);line-height:1.05;font-variant-numeric:tabular-nums}
+  .pt .pn{display:block;font-size:12px;color:var(--mute)}
+  .vcap{margin-top:14px;font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+  .vcap a{color:var(--redD);text-underline-offset:3px}
+  .pdfonly{display:none}
+
+  /* close */
+  #close{background:var(--bg);color:var(--text);flex-direction:column;justify-content:center;position:relative}
+  #close h2{max-width:1000px}
+  #close .line{max-width:600px}
+  .sign{margin-top:40px;font-size:15px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+  .sign a{font-weight:600;text-underline-offset:4px}
+  .sign a.btn{background:var(--text);color:#fff;text-decoration:none;border-radius:0;padding:14px 28px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;transition:background .3s}
+  .sign a.btn:hover{background:var(--redD)}
+  .ig{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:10px 18px 10px 14px;border:1px solid var(--redD);border-radius:999px;color:var(--redD);text-decoration:none;font-size:15px;font-weight:600;letter-spacing:.02em;transition:background .3s,color .3s}
+  .ig:hover{background:var(--redD);color:#fff}
+
+  @media screen and (max-width:900px){
+    .frame{height:52vh;height:52svh}
+    .words{min-height:0;padding:72px 32px 36px}
+    .split,#film .split{grid-template-columns:1fr;gap:28px}
+    .real{max-width:none;aspect-ratio:4/5;margin:0}
+    .slide:not(#hero){min-height:0}
+    #say{min-height:64svh;display:flex}
+    #hero{display:block;min-height:0;background:var(--bg);color:var(--text)}
+    #hero .frame{position:relative;inset:auto;height:62vh;height:62svh}
+    #hero .frame img{object-position:72% 40%}
+    #hero .shade{display:none}
+    #hero .inner{padding:26px 32px 56px}
+    #hero h1{text-shadow:none}
+    #hero .it{color:var(--red)}
+    #hero .brush path{stroke:var(--sand)}
+    .tag{backdrop-filter:none;-webkit-backdrop-filter:none;background:none;border-color:var(--faint)}
+    .scrollcue{display:none}
+    .ptiles{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:38%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-right:-24px;padding-right:24px}
+    .pt{scroll-snap-align:start}
+  }
+  @media screen and (max-width:640px){
+    .bar{padding:15px 16px;font-size:10.5px;letter-spacing:.14em}
+    .slide{padding:64px 16px 52px}
+    .shot,#hero{padding:0}
+    .words{padding:48px 16px 24px}
+    #hero .inner{padding:22px 16px 44px}
+    h1{font-size:44px}
+    h2,.words h2{font-size:34px}
+    .tag{font-size:11px;padding:7px 12px;margin-bottom:18px}
+    .line,.words .line{margin-top:16px;max-width:360px;font-size:15px}
+    .model{margin-top:14px;font-size:9px;letter-spacing:.14em}
+    .eyebrow{margin-bottom:12px;font-size:10px}
+    .stats{gap:10px;margin-top:24px}
+    .stat{padding-top:12px}
+    .stat b{font-size:34px}
+    .stat>span{font-size:8px;letter-spacing:.06em;margin-top:7px}
+    .with{margin-top:20px;font-size:8.5px;letter-spacing:.12em;line-height:1.9}
+    .vcap{font-size:9px;letter-spacing:.12em}
+    .ptiles{margin-top:24px;gap:10px;grid-auto-columns:31%}
+    .pt .pb{font-size:8px;letter-spacing:.1em;margin-top:8px}
+    .pt b{font-size:22px}
+    .pt .pn{font-size:10.5px}
+    #say{min-height:0;padding-top:72px;padding-bottom:64px}
+    .sign{margin-top:22px;font-size:13.5px}
+    .sign a.btn{padding:12px 20px;font-size:11px}
+    #close{padding-top:56px;padding-bottom:64px}
+    .ig{margin-top:16px;font-size:14px;padding:8px 15px 8px 12px}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.r{opacity:1;transform:none}.brush path{stroke-dashoffset:0}}
+
+  /* full pictures at every width: the frame follows the 3:2 picture, edge to edge */
+  .shot .frame{height:min(66.667vw,88vh)!important;height:min(66.667vw,88svh)!important}
+  @media print, screen and (min-width:901px){#say{min-height:70vh;min-height:70svh;padding:110px 32px 40px}#who{min-height:0;padding:60px 32px 100px}#film{min-height:0;padding:100px 32px}#proof{min-height:0;padding:100px 32px}}
+
+  /* the scroll icon: a Land Cruiser drives down its own lane on the right as you scroll, leaving a dusty track, and parks by the close */
+  #llayer{position:fixed;inset:0;z-index:30;overflow:hidden;pointer-events:none}
+  #leaf{position:absolute;left:0;top:0;width:120px;height:120px;margin:-60px 0 0 -60px;opacity:0;will-change:transform,opacity}
+  #leaf .bank{position:absolute;inset:0;will-change:transform;filter:drop-shadow(0 8px 10px rgba(22,21,15,.25))}
+  #leaf img{width:100%;height:100%;object-fit:contain;max-width:none}
+  #track{position:absolute;left:0;top:0;width:14px;margin-left:-7px;z-index:30;pointer-events:none;height:0;opacity:.55;
+    background:linear-gradient(90deg,transparent 0 1px,var(--sand) 1px 4px,transparent 4px 10px,var(--sand) 10px 13px,transparent 13px);
+    -webkit-mask:repeating-linear-gradient(180deg,#000 0 7px,rgba(0,0,0,.35) 7px 10px);mask:repeating-linear-gradient(180deg,#000 0 7px,rgba(0,0,0,.35) 7px 10px)}
+  #fslot{position:absolute;right:2%;top:50%;width:230px;height:230px;margin-top:-115px;z-index:2;pointer-events:none;border-radius:50%;
+    background:radial-gradient(circle,rgba(179,154,114,.45),rgba(179,154,114,0) 68%);opacity:.3;transition:opacity 1s}
+  #fslot.on{opacity:1}
+  #fslot b{position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px 0 0 -60px}
+  @media print, screen and (min-width:900px){#close h2,#close .line{max-width:min(1000px,calc(100% - 340px))}}
+  @media screen and (max-width:899px){#llayer,#track{display:none}#fslot{display:none}}
+  #lhome{display:block;width:110px;height:110px;margin:18px 0 0 6px;pointer-events:none}
+  #snowfx{position:fixed;inset:0;z-index:31;pointer-events:none}
+  @media print, screen and (min-width:900px){
+    .slide:not(#hero) .inner{max-width:min(1280px,calc(100% - 2*var(--laneF,0px)))}
+    .words{max-width:min(1344px,calc(100% - 2*var(--laneF,0px)))}
+    .shot .frame{z-index:40}
+  }
+  @media screen and (max-width:899px){#lhome{display:none}#snowfx{display:none}}
+  .iglink{color:inherit;text-decoration:underline;text-underline-offset:3px}
+
+  /* static mode: nothing hidden */
+  html.st .r{opacity:1;transform:none;transition:none}
+  html.st .brush path{stroke-dashoffset:0;transition:none}
+  html.st .scrollcue,html.st .frame .cover,html.st #llayer,html.st #track,html.st #snowfx{display:none!important}
+  html.st .bar{position:absolute}
+  html.st .slide{min-height:0}html.st #hero{height:900px}html.st #say{height:640px}
+  html.st .shot .frame{height:min(66.667vw,88svh)!important}
+  @media screen and (max-width:900px){html.st #hero,html.st #say{height:auto}html.st #hero .frame{height:500px}html.st #say{min-height:0}}
+  html.st .real img{transform:none;transition:none}
+  html.st #fslot{opacity:1;background:url(img/car.png?v=1) center/120px auto no-repeat,radial-gradient(circle,rgba(179,154,114,.45),rgba(179,154,114,0) 68%)}
+
+  /* PDF: one landscape page per slide (1440 x 900), ideas laid out words left, photo right */
+  @page{size:1440px 900px;margin:0}
+  html.pdf body:before{display:none}
+  html.pdf .bar{display:none}
+  html.pdf .slide{width:1440px;height:900px;min-height:0!important;padding:0 96px;break-after:page;page-break-after:always;overflow:hidden}
+  html.pdf .slide .inner{max-width:none!important}
+  html.pdf #hero{padding:0}
+  html.pdf #hero .inner{padding:150px 80px 0}
+  html.pdf #say{padding:0 96px}
+  html.pdf .shot{display:grid;grid-template-columns:440px 1000px;align-items:center;padding:0;gap:0}
+  html.pdf .shot .words{padding:0 44px 0 72px;max-width:none!important}
+  html.pdf .shot .words h2{font-size:50px}
+  html.pdf .shot .frame{height:667px!important;width:1000px;z-index:1}
+  html.pdf .shot .frame img{object-position:50% 50%!important}
+  html.pdf .video video{display:none}
+  html.pdf .video .pdfposter{display:block}
+  html.pdf .ptiles{gap:16px}
+  html.pdf .pdfonly{display:block}
+  html.pdf #close{padding:0 96px}
+  html.pdf #fslot{right:6%}
+  html.pdf #close{break-after:auto;page-break-after:auto}
+</style>
+</head>
+<body>
+<canvas id="snowfx" aria-hidden="true"></canvas><div id="track" aria-hidden="true"></div><div id="llayer" aria-hidden="true"><div id="leaf"><div class="bank"><img src="img/car.png?v=1" alt=""></div></div></div>
+<div class="bar onhero"><span>Toyota<span class="x">×</span>Callie Rounds</span><span class="pct"><i></i><span id="pctv">0%</span></span></div>
+
+<!-- 01 hero -->
+<section class="slide" id="hero">
+  <div class="frame"><img src="img/hero.jpg?v=1" alt="Callie beside a Toyota Land Cruiser on a mountain road above a sea of clouds at sunrise" fetchpriority="high"><div class="shade"></div></div>
+  <div class="inner">
+    <div class="tag fx"><i></i>A collaboration proposal for Toyota</div>
+    <h1><span class="splitw">The best stories</span><br><span class="splitw">are written</span><br><span class="it">in dust and mud.</span></h1>
+    <b id="lhome" aria-hidden="true"></b>
+  </div>
+  <div class="scrollcue">Scroll</div>
+</section>
+
+<!-- 02 statement -->
+<section class="slide" id="say">
+  <div class="inner">
+    <h2><span class="splitw">Every big jump starts with a long drive.</span> <span class="it">Toyota gets us there.</span></h2>
+  </div>
+</section>
+
+<!-- 03 who -->
+<section class="slide" id="who">
+  <div class="inner split">
+    <div>
+      <div class="eyebrow r">Who's asking</div>
+      <h2 class="r d1">Hi, I'm <span class="it">Callie.</span></h2>
+      <a class="ig r d1" href="https://www.instagram.com/callie.rounds/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg><span>@callie.rounds</span></a>
+      <p class="line r d2">An extreme sports athlete with a passion for creating content in conditions most people never get the chance to film in.</p>
+      <div class="stats r d3">
+        <div class="stat"><b><span data-count="560" data-suffix="K+">560K+</span></b><span>Combined audience</span></div>
+        <div class="stat"><b><span data-count="33" data-suffix="+">33+</span></b><span>Countries filmed in</span></div>
+        <div class="stat"><b><span data-count="700" data-suffix="+">700+</span></b><span>Skydives</span></div>
+      </div>
+      <p class="with r d4">Worked with <b>DJI · Royal Caribbean · Insta360 · Lexar · Relais &amp; Châteaux</b></p>
+    </div>
+    <figure class="real r d2"><img src="img/portrait-dunes-golden.jpg?v=1" alt="Callie Rounds in the dunes" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- 04 the team and the proof film -->
+<section class="slide" id="film">
+  <div class="inner split">
+    <div>
+      <div class="eyebrow r">How we work</div>
+      <h2 class="r d1">We come <span class="it">with a team.</span></h2>
+      <p class="line r d2">I work with a team of filmmakers and aerial camera flyers, and a network of athletes and creators, so you get a produced film as well as my audience. Most of the places I jump into sit at the end of a long dirt road, which is exactly where Toyota has always belonged, so I'd love to bring this approach to Toyota.</p>
+    </div>
+    <div class="r d2">
+      <div class="video"><img class="pdfposter" src="video/insta360-x5-poster.jpg" alt="Insta360 X5 global launch film"><video src="video/insta360-x5.mp4" poster="video/insta360-x5-poster.jpg" controls playsinline preload="metadata" controlslist="nodownload" title="Insta360 X5 global launch"></video></div>
+      <p class="vcap">Featured creator, Insta360 X5 global launch<span class="pdfonly" style="margin-top:6px">Watch it in the online deck: <a href="https://callie-rounds-media.github.io/toyota-preview/">callie-rounds-media.github.io/toyota-preview</a></span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 04b brand proof -->
+<section class="slide" id="proof">
+  <div class="inner">
+    <div class="eyebrow r">Past brand work</div>
+    <h2 class="r d1">Over 10 million views <span class="it">for DJI alone.</span></h2>
+    <div class="ptiles r d2"><a class="pt" href="https://www.instagram.com/reel/DY2DdquhTQr/" target="_blank" rel="noopener"><img src="img/proof/fanatics.jpg" alt="Fanatics Collect: Everest skydive" loading="lazy"><span class="pb">Fanatics Collect</span><b>2.47M</b><span class="pn">Everest skydive</span></a><a class="pt" href="https://www.instagram.com/reel/DYQCYeyBk_n/" target="_blank" rel="noopener"><img src="img/proof/nano-review.jpg" alt="DJI Osmo Nano: The review" loading="lazy"><span class="pb">DJI Osmo Nano</span><b>2.22M</b><span class="pn">The review</span></a><a class="pt" href="https://www.instagram.com/reel/Da71or-R6tS/" target="_blank" rel="noopener"><img src="img/proof/balloon.jpg" alt="DJI Osmo 360: Hot air balloon" loading="lazy"><span class="pb">DJI Osmo 360</span><b>2.04M</b><span class="pn">Hot air balloon</span></a><a class="pt" href="https://www.instagram.com/reel/DWip4RugQOh/" target="_blank" rel="noopener"><img src="img/proof/dunes.jpg" alt="DJI Osmo Nano: Into the dunes" loading="lazy"><span class="pb">DJI Osmo Nano</span><b>1.78M</b><span class="pn">Into the dunes</span></a><a class="pt" href="https://www.instagram.com/reel/DW9r57DEdpt/" target="_blank" rel="noopener"><img src="img/proof/motorbike.jpg" alt="DJI Osmo Nano: Sunset ride" loading="lazy"><span class="pb">DJI Osmo Nano</span><b>1.72M</b><span class="pn">Sunset ride</span></a><a class="pt" href="https://www.instagram.com/reel/DbLmXvlRmc3/" target="_blank" rel="noopener"><img src="img/proof/helijump.jpg" alt="DJI Osmo 360: Helicopter jump" loading="lazy"><span class="pb">DJI Osmo 360</span><b>1.06M</b><span class="pn">Helicopter jump</span></a><a class="pt" href="https://www.instagram.com/reel/DZtYmTTt-Zl/" target="_blank" rel="noopener"><img src="img/proof/paratrike.jpg" alt="DJI Osmo 360: Para trike" loading="lazy"><span class="pb">DJI Osmo 360</span><b>866K</b><span class="pn">Para trike</span></a></div>
+  </div>
+</section>
+
+<!-- 05 to 07 three ideas -->
+<section class="slide shot" id="c1">
+  <div class="words">
+    <div class="eyebrow r">Idea 01</div>
+    <h2 class="r d1">The jetpack <span class="it">world record.</span></h2>
+    <p class="line r d2">I'm training on a jet suit with Gravity right now, and next year I'll be attempting a world record. The film follows the whole journey, from the first wobbly training flights to record day, with Toyota right there with us, carrying the crew, the fuel and the suit down to the water's edge every morning.</p>
+    <span class="model r d3">Featuring the <b>Tundra</b></span>
+  </div>
+  <div class="frame"><img src="img/c1.jpg?v=1" alt="Callie flying a jet suit low over a misty lake at sunrise while her crew watches from beside a Toyota Tundra on the shore" loading="lazy"><div class="cover"></div></div>
+</section>
+
+<section class="slide shot" id="c2">
+  <div class="words">
+    <div class="eyebrow r">Idea 02</div>
+    <h2 class="r d1">My Toyota, <span class="it">anywhere in the world.</span></h2>
+    <p class="line r d2">A series where Toyota is my go-to vehicle wherever I am in the world, taking me down the dirt roads to remote airstrips, deserts and mountain drop zones for some of the craziest skydives I've ever done, so every episode starts and ends with the drive.</p>
+    <span class="model r d3">Featuring the <b>4Runner</b> and <b>Tacoma</b></span>
+  </div>
+  <div class="frame"><img src="img/c2.jpg?v=1" alt="Callie in her parachute at the open back of a Toyota 4Runner on a desert airstrip at golden hour, a jump plane waiting behind" loading="lazy"><div class="cover"></div></div>
+</section>
+
+<section class="slide shot" id="c3">
+  <div class="words">
+    <div class="eyebrow r">Idea 03</div>
+    <h2 class="r d1">The road trip <span class="it">film.</span></h2>
+    <p class="line r d2">A cinematic long-form film of a road trip across the country with my creator friends. At every stop a different friend takes on their own stunt, from highlining and BASE jumping to freediving, big-mountain skiing and my skydives, with Toyota at the centre of it all, carrying the whole crew and our gear from one stunt to the next.</p>
+    <span class="model r d3">Featuring the <b>Land Cruiser</b> and <b>Tundra</b></span>
+  </div>
+  <div class="frame"><img src="img/c3.jpg?v=1" alt="Callie sitting on the roof of a Toyota Land Cruiser at the edge of a desert canyon with friends sorting gear, a highline rigged across the canyon behind" loading="lazy"><div class="cover"></div></div>
+</section>
+
+<!-- 08 close -->
+<section class="slide" id="close">
+  <div class="inner">
+    <div class="eyebrow r">Next step</div>
+    <h2 class="r d1">Let's build it <span class="it">together</span> :)</h2>
+    <p class="line r d2">Each of these can grow into a single film or a whole series, and I'd love to shape the one that fits Toyota best with your team.</p>
+    <p class="sign r d2"><a class="btn" href="mailto:callierounds@gmail.com?subject=Toyota%20x%20Callie%20Rounds">Email Callie</a><span><a href="mailto:callierounds@gmail.com?subject=Toyota%20x%20Callie%20Rounds">callierounds@gmail.com</a> · <a href="https://www.instagram.com/callie.rounds/" target="_blank" rel="noopener">@callie.rounds</a></span></p>
+    <div id="fslot" aria-hidden="true"><b></b></div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var st=document.documentElement.classList.contains('st');
+  var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+
+  if(st)$$('img[loading]').forEach(function(i){i.loading='eager'});
+  $$('.it').forEach(function(el){
+    el.insertAdjacentHTML('beforeend','<svg class="brush" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 7 C 60 5, 140 5, 197 6"/></svg>');
+  });
+  function brushLen(){$$('.it').forEach(function(el){el.style.setProperty('--len',Math.ceil(el.offsetWidth*1.25+40)+'px')})}
+  brushLen();addEventListener('resize',brushLen);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(brushLen);
+
+  function count(el){
+    if(el.dataset.done||st||reduced)return;el.dataset.done=1;
+    var to=parseFloat(el.dataset.count),suf=el.dataset.suffix||'',t0=performance.now(),dur=1800;
+    (function step(t){var p=Math.max(0,Math.min(1,(t-t0)/dur)),e=1-Math.pow(1-p,4);el.textContent=Math.round(to*e)+suf;if(p<1)requestAnimationFrame(step)})(t0);
+    setTimeout(function(){el.textContent=to+suf},dur+300);
+  }
+
+  var slides=$$('.slide');
+  function show(s){if(s.classList.contains('in'))return;s.classList.add('in');$$('[data-count]',s).forEach(count)}
+  if(st||!('IntersectionObserver' in window)){slides.forEach(show)}
+  else{
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){show(e.target);io.unobserve(e.target)}})},{threshold:.2});
+    slides.forEach(function(s){io.observe(s)});
+  }
+  function sweep(){var vh=innerHeight;slides.forEach(function(s){var r=s.getBoundingClientRect();if(r.top<vh*.72&&r.bottom>vh*.28)show(s)})}
+  addEventListener('scroll',sweep,{passive:true});addEventListener('resize',sweep);addEventListener('hashchange',function(){setTimeout(sweep,80)});
+  setTimeout(sweep,60);
+
+  var pctv=$('#pctv'),barEl=$('.bar'),heroImg=$('#hero .frame'),last=-1,topText=$$('.eyebrow,h1,h2,.line,.stats,.tag,.sign,.video,.ptiles');
+  function onScroll(){
+    var h=document.documentElement,max=h.scrollHeight-h.clientHeight,p=max>0?Math.max(0,Math.min(1,(window.scrollY||h.scrollTop)/max)):1;
+    var v=st?100:Math.round(p*100);
+    if(v!==last){last=v;pctv.textContent=v+'%'}
+    var fr=heroImg.getBoundingClientRect();
+    barEl.classList.toggle('onhero',fr.bottom>40&&fr.top<10&&innerWidth>900);
+    if(st)return;
+    var hit=false;for(var k=0;k<topText.length;k++){var r=topText[k].getBoundingClientRect();if(r.width&&r.top<64&&r.bottom>4){hit=true;break}}
+    barEl.classList.toggle('off',hit);
+  }
+  addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+  if(st)return;
+
+  /* the Land Cruiser: it waits under the title, pulls out into its own lane on the right as you scroll (the content is narrowed so
+     nothing sits under it), drives down the page leaving a faint tyre track behind it, slips behind the photos, and parks by the
+     close with a small puff of dust. Lane method from Kyle's decks, same as the SKIMS hat. */
+  (function(){
+    var fl=$('#leaf'),bank=$('#leaf .bank'),slot=$('#fslot b'),pad=$('#fslot'),home=$('#lhome'),track=$('#track'),root=document.documentElement,FW=120;
+    var clamp=function(v){return v<0?0:v>1?1:v},ease=function(t){return t*t*(3-2*t)};
+    var t0=performance.now(),cx=0,cy=0,cs=1,first=true,landed=false,lastW=0,laneX=0,ext=0,lastY=scrollY,vel=0,trackTop=0;
+    var cv=$('#snowfx'),g=cv.getContext('2d'),P=[],running=false,D=1,COL=['#b39a72','#d8ccb6','#8a7350','#e7e2d8'];
+    function size(){D=Math.min(devicePixelRatio||1,2);cv.width=innerWidth*D;cv.height=innerHeight*D;g.setTransform(D,0,0,D,0,0)}
+    function puff(x,y){for(var i=0;i<50;i++){var a=Math.PI/2+(Math.random()-.5)*3.2,v=.8+Math.random()*2.6;P.push({x:x+(Math.random()-.5)*50,y:y+30,vx:Math.cos(a)*v,vy:-Math.abs(Math.sin(a)*v)*.6,r:2+Math.random()*5,l:1,d:.006+Math.random()*.008,c:COL[i%4]})}
+      if(!running){running=true;requestAnimationFrame(fx)}}
+    function fx(){g.clearRect(0,0,innerWidth,innerHeight);
+      for(var i=P.length-1;i>=0;i--){var q=P[i];q.vy+=.01;q.vx*=.97;q.vy*=.97;q.x+=q.vx;q.y+=q.vy;q.r+=.08;q.l-=q.d;if(q.l<=0){P.splice(i,1);continue}
+        g.globalAlpha=clamp(q.l*.7);g.fillStyle=q.c;g.beginPath();g.arc(q.x,q.y,q.r,0,7);g.fill()}
+      g.globalAlpha=1;if(P.length)requestAnimationFrame(fx);else running=false}
+    function lane(){var vw=innerWidth;lastW=vw;size();
+      if(vw<900){root.style.setProperty('--laneF','0px');return}
+      var sm=vw>=1600?.85:.62;ext=FW*sm;var need=Math.ceil(ext+36);
+      root.style.setProperty('--laneF',need+'px');
+      laneX=vw-need/2;
+      track.style.left=laneX+'px';
+      trackTop=$('#hero').offsetHeight;
+      if(window.ScrollTrigger)ScrollTrigger.refresh()}
+    lane();addEventListener('resize',function(){if(innerWidth!==lastW)lane()});addEventListener('load',lane);
+    function center(el){var r=el.getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+r.height/2,s:r.width/FW}}
+    (function go(now){
+      requestAnimationFrame(go);if(document.hidden)return;
+      var vw=innerWidth,vh=innerHeight;if(vw<900)return;
+      var y=scrollY,doc=document.documentElement.scrollHeight-vh,p=doc>0?y/doc:0,sm=ext/FW;
+      vel+=((y-lastY)-vel)*.08;lastY=y;
+      var h=center(home),s=center(slot);
+      var intro=clamp((now-t0-700)/900),e=1-Math.pow(1-intro,3);
+      var leave=ease(clamp(y/(vh*.7)));
+      var k=ease(clamp((vh*.95-s.y)/(vh*.5)));if(y>=doc-2)k=1;
+      var wx=laneX+Math.sin(now/3200+y*.002)*3,wy=vh*(.16+.6*p);
+      var tx=h.x+(wx-h.x)*leave,ty=h.y+(wy-h.y)*leave,ts=h.s+(sm-h.s)*leave;
+      ty-=(1-e)*30;
+      tx+=(s.x-tx)*k;ty+=(s.y-ty)*k;ts+=(s.s*.95-ts)*k;
+      var f=(first||k>=.999)?1:.16;first=false;
+      cx+=(tx-cx)*f;cy+=(ty-cy)*f;cs+=(ts-cs)*f;
+      fl.style.opacity=e.toFixed(3);
+      fl.style.transform='translate3d('+cx.toFixed(1)+'px,'+cy.toFixed(1)+'px,0) scale('+cs.toFixed(3)+')';
+      /* nose up while parked under the title, swings round to drive down the lane, then turns to park facing the words */
+      var head=180*leave, steer=Math.max(-8,Math.min(8,vel*.25))*(1-k)*leave;
+      head=head+(-90-head)*k;
+      bank.style.transform='rotate('+(head+steer).toFixed(2)+'deg)';
+      /* the tyre track: from the bottom of the hero down to just behind the car, in page coordinates */
+      var tip=y+cy-24*cs, tl=Math.max(0,tip-trackTop);
+      track.style.top=trackTop+'px';track.style.height=(leave>.6?tl:0)+'px';track.style.opacity=(.55*(1-k*.4)).toFixed(2);
+      track.style.position='absolute';
+      pad.classList.toggle('on',k>.98);
+      if(k>=.999&&!landed){landed=true;puff(s.x,s.y)}
+      if(k<.9&&landed)landed=false;
+    })(t0);
+  })();
+
+  $$('.splitw').forEach(function(el){
+    el.innerHTML=el.textContent.split(' ').map(function(w){return '<span class="wd">'+w+'</span>'}).join('');
+  });
+
+  function boot(){
+    if(typeof gsap==='undefined'||typeof ScrollTrigger==='undefined'||reduced)return;
+    gsap.registerPlugin(ScrollTrigger);
+    ScrollTrigger.config({ignoreMobileResize:true});
+    document.documentElement.classList.add('gs');
+    var phone=matchMedia('(max-width: 900px)').matches;
+    var open=gsap.timeline({delay:.1});
+    open.fromTo('#hero .frame',{opacity:0},{opacity:1,duration:.8,ease:'power1.out'})
+        .fromTo('#hero .frame img',{scale:1.1},{scale:1.04,duration:1.8,ease:'power2.out'},0)
+        .fromTo('#hero .tag',{opacity:0,y:18},{opacity:1,y:0,duration:.9},.7)
+        .fromTo('#hero h1 .wd, #hero h1 .it',{y:40,opacity:0},{y:0,opacity:1,stagger:.12,duration:1,ease:'power3.out'},.8);
+    if(!phone)gsap.to('#hero .frame img',{yPercent:6,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}});
+    gsap.fromTo('#say h2 .wd, #say h2 .it',{y:phone?-10:-24,opacity:0},{y:0,opacity:1,stagger:.08,ease:'power2.out',duration:.35,scrollTrigger:{trigger:'#say',start:'top 80%',end:'top 12%',scrub:.6}});
+    var enter=function(id){return {trigger:id,start:'top 82%',end:'top 20%',scrub:.6}};
+    gsap.to('#c1 .cover',{xPercent:100,ease:'none',scrollTrigger:enter('#c1')});
+    gsap.to('#c2 .cover',{yPercent:-100,ease:'none',scrollTrigger:enter('#c2')});
+    gsap.to('#c3 .cover',{xPercent:-100,ease:'none',scrollTrigger:enter('#c3')});
+    $$('.shot .frame img').forEach(function(img){
+      gsap.fromTo(img,{scale:1.06},{scale:1,ease:'none',scrollTrigger:{trigger:img.closest('.slide'),start:'top bottom',end:'bottom top',scrub:true}});
+    });
+    addEventListener('load',function(){ScrollTrigger.refresh();onScroll()});
+    ScrollTrigger.addEventListener('refresh',onScroll);
+  }
+  ['vendor/gsap.min.js','vendor/ScrollTrigger.min.js'].reduce(function(prev,src){
+    return prev.then(function(){return new Promise(function(res){var s=document.createElement('script');s.src=src;s.onload=res;s.onerror=res;document.head.appendChild(s)})});
+  },Promise.resolve()).then(boot);
+})();
+</script>
+</body>
+</html>
